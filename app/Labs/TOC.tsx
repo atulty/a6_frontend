@@ -68,7 +68,7 @@ export default function TOC() {
       </NavItem>
       <NavItem>
         <NavLink
-          href="https://github.com/atulty/CS5610/tree/a5/kambaz-next-js_A5_Atul"
+          href="https://github.com/atulty/a6_frontend"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -77,7 +77,7 @@ export default function TOC() {
       </NavItem>
       <NavItem>
         <NavLink
-          href="https://github.com/atulty/kambaz-node-server-app"
+          href="https://github.com/atulty/a6_backend"
           target="_blank"
           rel="noopener noreferrer"
         >
